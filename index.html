@@ -1,0 +1,46 @@
+<DOCTYPE html>
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <title>Counter-Strike Team Brackets</title>
+        <script src="script.js" ></script>
+</head>
+    <body>
+        <header>
+            <h1>Counter-Strike Team Brackets</h1>
+        </header>
+
+        <h2>Teams</h2>
+
+        <main>
+            <section class="bracket">
+                <input class="team" id="team" placeholder="Team 1">
+                <input class="team" id="team" placeholder="Team 2">
+                <input class="team" id="team" placeholder="Team 3">
+                <input class="team" id="team" placeholder="Team 4">
+                <input class="team" id="team" placeholder="Team 5">
+                <input class="team" id="team" placeholder="Team 6">
+                <input class="team" id="team" placeholder="Team 7">
+                <input class="team" id="team" placeholder="Team 8">
+                <input class="team" id="team" placeholder="Team 9">
+                <input class="team" id="team" placeholder="Team 10">
+            </section>
+
+        <button onclick='saveTeams()'>Save Teams</button>
+
+         <h2>Matches</h2>
+        <button onclick="showPage('playin')">Play-in</button>
+        <button onclick="showPage('quarters')">Quarterfinals</button>
+        <button onclick="showPage('finals')">Semis and Final</button>
+
+        <div id="playin" class="page"></div>
+         <div id="quarters" class="page" hidden></div>
+        <div id="finals" class="page" hidden></div>
+
+
+        </main>
+    </body>
+    </html>

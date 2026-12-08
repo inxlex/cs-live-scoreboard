@@ -1,0 +1,7 @@
+body {
+    background-gradient: linear-gradient(to bottom, #0957ff, #ffdd04);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat:repeat;
+}
